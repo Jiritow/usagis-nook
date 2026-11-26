@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Usagi's Nook</title>
+<link rel="stylesheet" href="style.css">
+<head>
+<body>
+<header>
+<a href="index.html" class="logo">Usagi's Nook.</a>
+<nav aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="index.html#menu">Our Menu</a>
+<a href="index.html#about">About Us</a>
+</nav>
+</header>
+
+<main class="contact-page">
+<h1>Contact Us</h1>
+<p>Have a question or something you'd like us to know?</p>
+
+<form id="contactForm" class="contact-form" method="post" aria-describedby="form-note">
+<label for="contact-name">Name</label>
+<input id="contact-name" name="name" type="text" autocomplete="name" required>
+
+<label for="contact-email">Email</label>
+<input id="contact-email" name="email" type="email" autocomplete="email"
+pattern="[^@]+@[^@]+\.[^@]+" aria-describedby="email-error" required>
+<p id="email-error" class="field-error" aria-live="polite"></p>
+
+<label for="contact-concern">Concern</label>
+<textarea id="contact-concern" name="concern" rows="5" required></textarea>
+
+<p id="form-note">This demo form confirms your submission on screen. Use the email links below to reach us directly.</p>
+<button class="button" type="submit">Submit</button>
+</form>
+
+<dialog id="contactConfirmation" class="contact-confirmation" aria-labelledby="confirmation-title">
+<h2 id="confirmation-title">Thanks for your message!</h2>
+<p>Your demo submission is complete.</p>
+<form method="dialog">
+<button class="button">OK</button>
+</form>
+</dialog>
+
+<h2>Email us directly</h2>
+<table class="contact-table" aria-label="Usagi's Nook contacts">
+<thead>
+<tr>
+<th scope="col">Name</th>
+<th scope="col">Email</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Abetria, Yuan V.</th>
+<td><a href="mailto:yvabetria@feudiliman.edu.ph">yvabetria@feudiliman.edu.ph</a></td>
+</tr>
+<tr>
+<th scope="row">Boydon, John Mike B.</th>
+<td><a href="mailto:jbboydon@feudiliman.edu.ph">jbboydon@feudiliman.edu.ph</a></td>
+</tr>
+<tr>
+<th scope="row">Concepcion, Nicolai Audric G.</th>
+<td><a href="mailto:ngconcepcion@feudiliman.edu.ph">ngconcepcion@feudiliman.edu.ph</a></td>
+</tr>
+<tr>
+<th scope="row">Flores, Jedrich Matt B.</th>
+<td><a href="mailto:jbflores@feudiliman.edu.ph">jbflores@feudiliman.edu.ph</a></td>
+</tr>
+</tbody>
+</table>
+<a href="index.html" class="button">Back to Home</a>
+</main>
+
+<footer>
+<h2>Usagi's Nook.</h2>
+<p>A hop away from happiness</p>
+</footer>
+<script src="./app.js"></script>
+</body>
+</html>
